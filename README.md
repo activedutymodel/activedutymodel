@@ -54,20 +54,23 @@
 
 ## 🎓 Training
 
-- **Code Platoon**: Full-Stack Software Engineering
+- **Code Platoon**: Full-Stack Software Engineering + AI, 2026
 - **U.S. Marine Corps**: Sergeant, 2018–2023
+- **Prairie State College**: Alpha Beta Gamma Honors Society, Associate's degree, 2013-2015
 
 ## 📚 Currently learning
 
-- Cybersecurity and penetration testing
-- Writing about what I build on [my blog](https://cybersnail.dev/blog)
+- Cybersecurity, penetration testing, + AI
+- Writing about what I build on my [blog](https://cybersnail.dev/blog)
 
 ---
 
 ## 📫 Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-cybersnail.dev-7EE0B8)](https://cybersnail.dev)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephanieasauskas)
+
 [![Contact](https://img.shields.io/badge/Say_hi-contact_form-E1B12C)](https://cybersnail.dev/#contact)
 
 *Slow pets, quick deploys.*
