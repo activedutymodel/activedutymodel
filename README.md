@@ -8,12 +8,12 @@
 
 ## ⭐ Featured work
 
-**[Claim²Away](https://claimsquaredaway.com)** · *solo, live*
+**[Claim²Away](https://claimsquaredaway.com)** · *Solo, live*
 > Helps veterans organize VA disability claim evidence by condition, track what's missing, and generate one packet for a Fully Developed Claim.
 - React frontend, Django REST API with Google sign-in, PostgreSQL, PDF generation, automated tests
 - Deployed with Docker and Caddy on AWS EC2
 
-**STAR Civilian** · *team of four women veterans*
+**STAR Civilian** · *Team of four women veterans*
 > Maps a veteran's background to civilian careers, then generates tailored résumés and STAR interview answers.
 - I built every React page plus the progress timeline, the Django history app, and the team's README and Git workflow guide
 - [Watch the demo](https://vimeo.com/1256888667)
@@ -23,7 +23,7 @@
 - Chunking, embeddings in PostgreSQL with pgvector, retrieval, and a local Llama 3.2 model with conversation history
 - Says "not in your materials" instead of making answers up
 
-**[Portfolio site](https://github.com/activedutymodel/portfolio)** · *the site you came from*
+**[Portfolio](https://github.com/activedutymodel/portfolio)**
 > React + Django, with a Markdown blog, scheduled posts, privacy-friendly click tracking, and a spam-protected contact form. Self-hosted on EC2 with Docker.
 
 ---
