@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://cybersnail.dev">
+    <img src="cyber-snail-logo-wide.png" alt="Cyber Snail logo" width="320">
+  </a>
+</p>
+
 # Hi, I'm Steph 🐌
 
 **Marine Corps veteran turned full-stack developer.** I build practical tools with React, Django, and PostgreSQL, often for fellow veterans. Next up: cybersecurity and AI.
