@@ -13,10 +13,9 @@
 - React frontend, Django REST API with Google sign-in, PostgreSQL, PDF generation, automated tests
 - Deployed with Docker and Caddy on AWS EC2
 
-**STAR Civilian** · *Team of four women veterans*
+**[STAR Civilian](https://vimeo.com/1256888667)** · *Team of four women veterans*
 > Maps a veteran's background to civilian careers, then generates tailored résumés and STAR interview answers.
 - I built every React page plus the progress timeline, the Django history app, and the team's README and Git workflow guide
-- [Watch the demo](https://vimeo.com/1256888667)
 
 **[AI Study Assistant](https://github.com/activedutymodel/ai-study-assistant)** · *RAG*
 > Upload your notes, then ask questions and get answers drawn only from your own material, with sources.
